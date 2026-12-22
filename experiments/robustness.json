@@ -1,0 +1,161 @@
+{
+  "model": "aimlfis_hybrid-resnet18",
+  "threshold": 0.7,
+  "n_test_samples": 48,
+  "conditions": [
+    {
+      "condition": "Clean Baseline",
+      "mode": "clean",
+      "param": 0.0,
+      "dice": 0.4275,
+      "forged_dice": 0.1135,
+      "iou": 0.4129,
+      "boundary_f1": 0.3635,
+      "pixel_auroc": 0.5659,
+      "delta_dice_vs_clean": 0.0
+    },
+    {
+      "condition": "JPEG Q90",
+      "mode": "jpeg",
+      "param": 90.0,
+      "dice": 0.4295,
+      "forged_dice": 0.1167,
+      "iou": 0.4149,
+      "boundary_f1": 0.3656,
+      "pixel_auroc": 0.5657,
+      "delta_dice_vs_clean": 0.002
+    },
+    {
+      "condition": "JPEG Q70",
+      "mode": "jpeg",
+      "param": 70.0,
+      "dice": 0.4309,
+      "forged_dice": 0.1188,
+      "iou": 0.4164,
+      "boundary_f1": 0.3679,
+      "pixel_auroc": 0.5644,
+      "delta_dice_vs_clean": 0.0034
+    },
+    {
+      "condition": "JPEG Q50",
+      "mode": "jpeg",
+      "param": 50.0,
+      "dice": 0.4318,
+      "forged_dice": 0.1202,
+      "iou": 0.4175,
+      "boundary_f1": 0.3687,
+      "pixel_auroc": 0.565,
+      "delta_dice_vs_clean": 0.0043
+    },
+    {
+      "condition": "JPEG Q30",
+      "mode": "jpeg",
+      "param": 30.0,
+      "dice": 0.432,
+      "forged_dice": 0.1206,
+      "iou": 0.4181,
+      "boundary_f1": 0.3689,
+      "pixel_auroc": 0.5634,
+      "delta_dice_vs_clean": 0.0045
+    },
+    {
+      "condition": "Double JPEG Q85->70",
+      "mode": "double_jpeg",
+      "param": 85.0,
+      "dice": 0.429,
+      "forged_dice": 0.1158,
+      "iou": 0.4141,
+      "boundary_f1": 0.3665,
+      "pixel_auroc": 0.5645,
+      "delta_dice_vs_clean": 0.0015
+    },
+    {
+      "condition": "Gaussian Noise s=6",
+      "mode": "noise",
+      "param": 6.0,
+      "dice": 0.4302,
+      "forged_dice": 0.1178,
+      "iou": 0.4163,
+      "boundary_f1": 0.3648,
+      "pixel_auroc": 0.5677,
+      "delta_dice_vs_clean": 0.0027
+    },
+    {
+      "condition": "Gaussian Noise s=12",
+      "mode": "noise",
+      "param": 12.0,
+      "dice": 0.4317,
+      "forged_dice": 0.1201,
+      "iou": 0.419,
+      "boundary_f1": 0.3698,
+      "pixel_auroc": 0.5637,
+      "delta_dice_vs_clean": 0.0042
+    },
+    {
+      "condition": "Gaussian Blur k=3",
+      "mode": "blur",
+      "param": 3.0,
+      "dice": 0.4308,
+      "forged_dice": 0.1186,
+      "iou": 0.4163,
+      "boundary_f1": 0.3692,
+      "pixel_auroc": 0.5604,
+      "delta_dice_vs_clean": 0.0033
+    },
+    {
+      "condition": "Gaussian Blur k=5",
+      "mode": "blur",
+      "param": 5.0,
+      "dice": 0.4291,
+      "forged_dice": 0.1161,
+      "iou": 0.4142,
+      "boundary_f1": 0.3629,
+      "pixel_auroc": 0.5605,
+      "delta_dice_vs_clean": 0.0016
+    },
+    {
+      "condition": "Resize 0.75x",
+      "mode": "resize",
+      "param": 0.75,
+      "dice": 0.4312,
+      "forged_dice": 0.1193,
+      "iou": 0.4167,
+      "boundary_f1": 0.3692,
+      "pixel_auroc": 0.5604,
+      "delta_dice_vs_clean": 0.0037
+    },
+    {
+      "condition": "Resize 0.50x",
+      "mode": "resize",
+      "param": 0.5,
+      "dice": 0.4292,
+      "forged_dice": 0.1161,
+      "iou": 0.4143,
+      "boundary_f1": 0.364,
+      "pixel_auroc": 0.5604,
+      "delta_dice_vs_clean": 0.0017
+    },
+    {
+      "condition": "Social Media Sim",
+      "mode": "social_media",
+      "param": 0.0,
+      "dice": 0.4294,
+      "forged_dice": 0.1164,
+      "iou": 0.4145,
+      "boundary_f1": 0.3638,
+      "pixel_auroc": 0.5621,
+      "delta_dice_vs_clean": 0.0019
+    },
+    {
+      "condition": "Screenshot Re-quant",
+      "mode": "screenshot",
+      "param": 0.0,
+      "dice": 0.4304,
+      "forged_dice": 0.118,
+      "iou": 0.4157,
+      "boundary_f1": 0.3648,
+      "pixel_auroc": 0.5624,
+      "delta_dice_vs_clean": 0.0029
+    }
+  ]
+}

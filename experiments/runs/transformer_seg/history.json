@@ -1,0 +1,50 @@
+[
+  {
+    "epoch": 1,
+    "lr": 0.00015,
+    "elapsed_sec": 272.5,
+    "train_loss": 1.8894,
+    "train_bce": 0.5481,
+    "train_dice_loss": 0.871,
+    "val_bce": 0.6302,
+    "val_dice": 0.0776,
+    "val_iou": 0.0519,
+    "val_forged_dice": 0.1553,
+    "val_forged_iou": 0.1038,
+    "val_bf1": 0.0157,
+    "val_img_auroc": 0.5283,
+    "selection_score": 0.1281
+  },
+  {
+    "epoch": 2,
+    "lr": 7.5e-05,
+    "elapsed_sec": 210.46,
+    "train_loss": 1.6883,
+    "train_bce": 0.4512,
+    "train_dice_loss": 0.8216,
+    "val_bce": 0.4011,
+    "val_dice": 0.1927,
+    "val_iou": 0.1806,
+    "val_forged_dice": 0.1041,
+    "val_forged_iou": 0.08,
+    "val_bf1": 0.1613,
+    "val_img_auroc": 0.5342,
+    "selection_score": 0.1351
+  },
+  {
+    "epoch": 3,
+    "lr": 7e-06,
+    "elapsed_sec": 214.74,
+    "train_loss": 1.6529,
+    "train_bce": 0.4279,
+    "train_dice_loss": 0.8235,
+    "val_bce": 0.3701,
+    "val_dice": 0.153,
+    "val_iou": 0.1429,
+    "val_forged_dice": 0.0872,
+    "val_forged_iou": 0.0671,
+    "val_bf1": 0.1182,
+    "val_img_auroc": 0.5098,
+    "selection_score": 0.1102
+  }
+]

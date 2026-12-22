@@ -1,0 +1,306 @@
+{
+  "arch": "hybrid_no_transformer",
+  "backbone": "resnet18",
+  "params_m": 16.436,
+  "img_size": 224,
+  "device": "cpu",
+  "epochs_run": 3,
+  "best_epoch": 2,
+  "optimal_threshold": 0.55,
+  "threshold_curve": {
+    "0.2": 0.0653,
+    "0.25": 0.0673,
+    "0.3": 0.0743,
+    "0.35": 0.0728,
+    "0.4": 0.0564,
+    "0.45": 0.3771,
+    "0.5": 0.406,
+    "0.55": 0.4204,
+    "0.6": 0.4194,
+    "0.65": 0.4183,
+    "0.7": 0.4172,
+    "0.75": 0.416,
+    "0.8": 0.4147
+  },
+  "total_train_sec": 680.29,
+  "checkpoint_path": "experiments\\ablation_ckpts\\hybrid_no_transformer_best.pt",
+  "val_metrics": {
+    "overall": {
+      "dice": 0.4204,
+      "iou": 0.4137,
+      "precision": 0.4233,
+      "recall": 0.5375,
+      "f1": 0.4204,
+      "pixel_acc": 0.9314,
+      "boundary_f1": 0.3919,
+      "pixel_auroc": 0.5595,
+      "n_samples": 64
+    },
+    "forged_only": {
+      "dice": 0.0596,
+      "iou": 0.0462,
+      "precision": 0.0653,
+      "recall": 0.075,
+      "f1": 0.0596,
+      "pixel_acc": 0.9105,
+      "boundary_f1": 0.0026,
+      "pixel_auroc": 0.5595,
+      "n_samples": 32
+    },
+    "authentic_pixel_fpr": 0.0477,
+    "authentic_n": 32,
+    "per_category": {
+      "ai_generated": {
+        "dice": 0.1154,
+        "iou": 0.0968,
+        "precision": 0.0968,
+        "recall": 0.1429,
+        "f1": 0.1154,
+        "pixel_acc": 0.8995,
+        "boundary_f1": 0.0,
+        "pixel_auroc": 0.6227,
+        "n_samples": 7
+      },
+      "authentic": {
+        "dice": 0.7812,
+        "iou": 0.7812,
+        "precision": 0.7812,
+        "recall": 1.0,
+        "f1": 0.7812,
+        "pixel_acc": 0.9523,
+        "boundary_f1": 0.7812,
+        "pixel_auroc": null,
+        "n_samples": 32
+      },
+      "copy_move": {
+        "dice": 0.0,
+        "iou": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "pixel_acc": 0.8404,
+        "boundary_f1": 0.0,
+        "pixel_auroc": 0.6176,
+        "n_samples": 4
+      },
+      "inpainting": {
+        "dice": 0.0044,
+        "iou": 0.0023,
+        "precision": 0.0023,
+        "recall": 0.0362,
+        "f1": 0.0044,
+        "pixel_acc": 0.9559,
+        "boundary_f1": 0.0028,
+        "pixel_auroc": 0.5025,
+        "n_samples": 16
+      },
+      "splicing": {
+        "dice": 0.2058,
+        "iou": 0.1532,
+        "precision": 0.2751,
+        "recall": 0.1644,
+        "f1": 0.2058,
+        "pixel_acc": 0.8371,
+        "boundary_f1": 0.0078,
+        "pixel_auroc": 0.6071,
+        "n_samples": 5
+      }
+    },
+    "image_level": {
+      "accuracy": 0.5156,
+      "f1": 0.3404,
+      "ece": 0.1718,
+      "auroc": 0.4609
+    },
+    "val_bce": 0.4923,
+    "threshold": 0.55
+  },
+  "test_metrics": {
+    "overall": {
+      "dice": 0.4355,
+      "iou": 0.4067,
+      "precision": 0.4444,
+      "recall": 0.5533,
+      "f1": 0.4355,
+      "pixel_acc": 0.8442,
+      "boundary_f1": 0.3353,
+      "pixel_auroc": 0.6661,
+      "n_samples": 112
+    },
+    "forged_only": {
+      "dice": 0.1757,
+      "iou": 0.1277,
+      "precision": 0.1906,
+      "recall": 0.2532,
+      "f1": 0.1757,
+      "pixel_acc": 0.753,
+      "boundary_f1": 0.0083,
+      "pixel_auroc": 0.6661,
+      "n_samples": 67
+    },
+    "authentic_pixel_fpr": 0.02,
+    "authentic_n": 45,
+    "per_category": {
+      "ai_generated": {
+        "dice": 0.312,
+        "iou": 0.2409,
+        "precision": 0.2409,
+        "recall": 0.4444,
+        "f1": 0.312,
+        "pixel_acc": 0.6965,
+        "boundary_f1": 0.0006,
+        "pixel_auroc": 0.7586,
+        "n_samples": 27
+      },
+      "authentic": {
+        "dice": 0.8222,
+        "iou": 0.8222,
+        "precision": 0.8222,
+        "recall": 1.0,
+        "f1": 0.8222,
+        "pixel_acc": 0.98,
+        "boundary_f1": 0.8222,
+        "pixel_auroc": null,
+        "n_samples": 45
+      },
+      "copy_move": {
+        "dice": 0.0729,
+        "iou": 0.0479,
+        "precision": 0.05,
+        "recall": 0.1396,
+        "f1": 0.0729,
+        "pixel_acc": 0.8356,
+        "boundary_f1": 0.0029,
+        "pixel_auroc": 0.6661,
+        "n_samples": 13
+      },
+      "inpainting": {
+        "dice": 0.0037,
+        "iou": 0.0019,
+        "precision": 0.1667,
+        "recall": 0.0019,
+        "f1": 0.0037,
+        "pixel_acc": 0.9288,
+        "boundary_f1": 0.0,
+        "pixel_auroc": 0.5944,
+        "n_samples": 6
+      },
+      "splicing": {
+        "dice": 0.1132,
+        "iou": 0.0675,
+        "precision": 0.2197,
+        "recall": 0.1495,
+        "f1": 0.1132,
+        "pixel_acc": 0.7243,
+        "boundary_f1": 0.0239,
+        "pixel_auroc": 0.5676,
+        "n_samples": 21
+      }
+    },
+    "image_level": {
+      "accuracy": 0.5893,
+      "f1": 0.54,
+      "ece": 0.1133,
+      "auroc": 0.7012
+    },
+    "val_bce": 0.7748,
+    "threshold": 0.55
+  },
+  "cross_dataset_metrics": {
+    "overall": {
+      "dice": 0.0383,
+      "iou": 0.025,
+      "precision": 0.0582,
+      "recall": 0.0588,
+      "f1": 0.0383,
+      "pixel_acc": 0.8224,
+      "boundary_f1": 0.0105,
+      "pixel_auroc": 0.6904,
+      "n_samples": 170
+    },
+    "forged_only": {
+      "dice": 0.0383,
+      "iou": 0.025,
+      "precision": 0.0582,
+      "recall": 0.0588,
+      "f1": 0.0383,
+      "pixel_acc": 0.8224,
+      "boundary_f1": 0.0105,
+      "pixel_auroc": 0.6904,
+      "n_samples": 170
+    },
+    "authentic_pixel_fpr": null,
+    "authentic_n": 0,
+    "per_category": {
+      "splicing": {
+        "dice": 0.0383,
+        "iou": 0.025,
+        "precision": 0.0582,
+        "recall": 0.0588,
+        "f1": 0.0383,
+        "pixel_acc": 0.8224,
+        "boundary_f1": 0.0105,
+        "pixel_auroc": 0.6904,
+        "n_samples": 170
+      }
+    },
+    "image_level": {
+      "accuracy": 0.2588,
+      "f1": 0.4112,
+      "ece": 0.3875,
+      "auroc": null
+    },
+    "val_bce": 0.5507,
+    "threshold": 0.55
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "lr": 0.0003,
+      "elapsed_sec": 144.37,
+      "train_loss": 2.9685,
+      "train_bce": 0.7268,
+      "train_dice_loss": 0.835,
+      "val_bce": 0.5253,
+      "val_dice": 0.4896,
+      "val_iou": 0.4875,
+      "val_forged_dice": 0.0105,
+      "val_forged_iou": 0.0063,
+      "val_bf1": 0.4844,
+      "val_img_auroc": 0.4854,
+      "selection_score": 0.1782
+    },
+    {
+      "epoch": 2,
+      "lr": 0.00015,
+      "elapsed_sec": 158.18,
+      "train_loss": 2.6945,
+      "train_bce": 0.6096,
+      "train_dice_loss": 0.8272,
+      "val_bce": 0.4923,
+      "val_dice": 0.406,
+      "val_iou": 0.3995,
+      "val_forged_dice": 0.062,
+      "val_forged_iou": 0.0489,
+      "val_bf1": 0.3764,
+      "val_img_auroc": 0.4609,
+      "selection_score": 0.1824
+    },
+    {
+      "epoch": 3,
+      "lr": 1.5e-05,
+      "elapsed_sec": 150.51,
+      "train_loss": 2.6635,
+      "train_bce": 0.6096,
+      "train_dice_loss": 0.831,
+      "val_bce": 0.4602,
+      "val_dice": 0.3611,
+      "val_iou": 0.3574,
+      "val_forged_dice": 0.0347,
+      "val_forged_iou": 0.0274,
+      "val_bf1": 0.3469,
+      "val_img_auroc": 0.5127,
+      "selection_score": 0.1489
+    }
+  ]
+}

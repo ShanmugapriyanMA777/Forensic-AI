@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Local data, raw shards, DB & runtime storage
+data/raw/
+data/processed/
+data/storage/
+data/*.db
+*.db-journal
+
+# Large model checkpoints (>100 MB exceeds standard Git limit)
+checkpoints/*.pt
+checkpoints/*.onnx
+experiments/ablation_ckpts/
+experiments/loss_sweep_ckpts/
+
+# Env & local QA artifacts
+.env
+.taste-skill/
+outputs/

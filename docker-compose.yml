@@ -1,0 +1,45 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-aimlfis}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-aimlfis_secret}
+      POSTGRES_DB: ${POSTGRES_DB:-aiml_fis}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U aimlfis -d aiml_fis"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-aimlfis}:${POSTGRES_PASSWORD:-aimlfis_secret}@postgres:5432/${POSTGRES_DB:-aiml_fis}
+      JWT_SECRET_KEY: ${JWT_SECRET_KEY:-rotate-this-secret-in-production}
+      CORS_ORIGINS: http://localhost:3000,http://localhost:80
+    volumes:
+      - storage_data:/app/data/storage
+      - ./checkpoints:/app/checkpoints:ro
+      - ./experiments:/app/experiments:ro
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+
+volumes:
+  pgdata:
+  storage_data:
